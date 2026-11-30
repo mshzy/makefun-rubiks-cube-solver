@@ -333,7 +333,7 @@ function solveOne(facelets, budgetEach) {
 // ---------- main ----------
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const BUDGET_PER_CUBE = Number(process.env.SOLVER_NODE_BUDGET ?? 16000000);
+const BUDGET_PER_CUBE = Number(process.env.SOLVER_NODE_BUDGET ?? 24000000);
 
 buildMoveTables();
 buildPruneTables();
